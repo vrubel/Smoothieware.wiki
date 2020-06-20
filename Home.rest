@@ -60,3 +60,20 @@
     switch.vacuum_pump.startup_state                    false     # Состояние модуля при включении платы
     switch.vacuum_pump.failsafe_set_to                  0         # Состояние в которое устанавливается выходной пин при краше программы прошивки
 
+
+Управление питанием воздушного клапана
+=====================================
+
+| **M112** - Включить воздушный клапан
+| **M113** - Выключить воздушный клапан
+
+.. code-block:: python
+
+    # Switch модуль управления питанием воздушного клапана
+    switch.air_valve.enable                            true       # Разрешает этот модуль
+    switch.air_valve.input_on_command                  M112       # Команда включения воздушного клапана
+    switch.air_valve.input_off_command                 M113       # Команда выключения воздушного клапана
+    switch.air_valve.output_pin                        2.5        # Выходной управлящиюй Pin
+    switch.air_valve.output_type                       digital    # Два состояния выходного пина - высокий, низкий
+    switch.air_valve.startup_state                     false      # Состояние модуля при включении платы
+    switch.air_valve.failsafe_set_to                   0          # Состояние в которое устанавливается выходной пин при краше программы прошивки
