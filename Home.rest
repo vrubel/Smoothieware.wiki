@@ -71,8 +71,8 @@
 
     # Switch модуль управления питанием воздушного клапана
     switch.air_valve.enable                            true       # Разрешает этот модуль
-    switch.air_valve.input_on_command                  M112       # Команда включения воздушного клапана
-    switch.air_valve.input_off_command                 M113       # Команда выключения воздушного клапана
+    switch.air_valve.input_on_command                  M1114      # Команда включения воздушного клапана
+    switch.air_valve.input_off_command                 M1115      # Команда выключения воздушного клапана
     switch.air_valve.output_pin                        2.5        # Выходной управлящиюй Pin
     switch.air_valve.output_type                       digital    # Два состояния выходного пина - высокий, низкий
     switch.air_valve.startup_state                     false      # Состояние модуля при включении платы
